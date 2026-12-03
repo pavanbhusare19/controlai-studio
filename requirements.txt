@@ -9,3 +9,4 @@ opencv-python-headless
 numpy==1.26.4
 Pillow
 huggingface-hub==0.36.2
+spaces
